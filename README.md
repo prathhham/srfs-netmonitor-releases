@@ -4,10 +4,13 @@ This repository hosts **public binary releases** and the **automatic update feed
 
 > **Source code is maintained separately in a private repository.**
 
-## Latest Release
-Download the latest version from the [Releases](https://github.com/prathhham/srfs-netmonitor-releases/releases/latest) page:
-- `SRFS_Console.exe` — Admin Console
-- `SRFS_Agent.exe` — Managed Workstation Agent (push via Console **System → Updates → Agents**)
+## Fresh PC Deployment
+Download **`SRFS_NetMonitor_Setup_v2.0.3.exe`** from the [Releases](https://github.com/prathhham/srfs-netmonitor-releases/releases/latest) page and run it as Administrator to install **Admin Console**, **Managed Workstation Agent**, and/or **TLS Relay Server**.
+
+## Release Assets
+- `SRFS_NetMonitor_Setup_v2.0.3.exe` — Combined Setup Installer (Console + Agent + Relay)
+- `SRFS_Console.exe` — Admin Console (auto-update asset)
+- `SRFS_Agent.exe` — Managed Workstation Agent (auto-update asset; push via Console **System → Updates → Agents**)
 - `update_manifest.json` — Release metadata and SHA-256 checksums
 
 ## Automatic Updates
